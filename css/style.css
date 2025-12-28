@@ -1,0 +1,83 @@
+
+    /* Basic reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    ul,ol {
+      list-style-type: none;
+    }
+    .container{
+        max-width: 1250px;
+    }
+    body {
+      font-family: Arial, sans-serif;
+    } 
+    /* end basic */
+
+    /* Navbar container */
+    nav {
+      background: #333;
+      padding: 0 20px;
+    }
+
+    nav ul li {
+      position: relative; /* Needed for dropdown positioning */
+      display: inline-block;
+    }
+
+    nav ul li a {
+      display: block;
+      padding: 15px 20px;
+      color: #fff;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      background: #444;
+    }
+
+    /* Dropdown menu */
+    nav ul li ul {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      background: #444;
+      min-width: 180px;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+
+    nav ul li ul li {
+      width: 100%;
+    }
+
+    nav ul li ul li a {
+      padding: 12px 15px;
+    }
+
+    /* Show dropdown on hover */
+    nav ul li:hover > ul {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    /* Multi-level dropdown (submenu) */
+    nav ul li ul li ul {
+      position: absolute;
+      top: 0;
+      left: 100%;
+      background: #555;
+      min-width: 180px;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+
+    nav ul li ul li:hover > ul {
+      opacity: 1;
+      visibility: visible;
+    }
